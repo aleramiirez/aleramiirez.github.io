@@ -857,7 +857,7 @@ section {
   background: transparent;
   border: none;
   padding: 0;
-  height: 480px;
+  height: 500px;
   perspective: 1200px;
   cursor: pointer;
   overflow: hidden;
@@ -1633,7 +1633,7 @@ footer .footer-logo {
   }
 
   .project-card {
-    height: 420px;
+    height: 470px;
   }
 
   .modal-features {
