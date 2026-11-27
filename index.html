@@ -342,15 +342,15 @@
 
       <div class="projects-grid">
 
-        <!-- Vesta -->
-        <div class="project-card reveal" onclick="openProject('vesta')">
+        <!-- Vesta (Destacado) -->
+        <div class="project-card featured reveal" onclick="openProject('vesta')">
           <div class="project-card-inner">
             <div class="project-card-front">
-              <div class="project-num">Proyecto 01</div>
+              <div class="project-num">Proyecto 01 <span class="project-badge-live">En Producción</span></div>
               <div class="project-preview-icon">🛒</div>
               <h3 class="project-title">Vesta</h3>
               <p class="project-subtitle">React 18 · TypeScript · Supabase Realtime · IA Vision · PWA</p>
-              <p class="project-brief">Aplicación web progresiva (PWA) offline-first con diseño Neumorphism para gestionar la compra cotidiana: listas compartidas en tiempo real, escaneo de tickets con IA, analítica de gasto y comparador de precios.</p>
+              <p class="project-brief">Aplicación web progresiva (PWA) offline-first en producción con diseño Neumorphism para gestionar la compra cotidiana: listas compartidas en tiempo real, escaneo de tickets con IA, analítica de gasto y comparador de precios.</p>
               <div class="project-techs">
                 <span class="project-tech">React 18 + TS</span>
                 <span class="project-tech">Supabase Realtime</span>
@@ -360,7 +360,7 @@
               <div class="project-cta">Ver proyecto <span>→</span></div>
             </div>
             <div class="project-card-back">
-              <div class="project-back-tag">Proyecto 01</div>
+              <div class="project-back-tag">Proyecto 01 · App en Producción 🚀</div>
               <h3 class="project-back-title">Vesta</h3>
               <div class="project-back-highlights">
                 <div class="highlight-item"><span class="hi-icon">🧾</span><span>Escaneo de tickets con Gemini y Groq Vision</span></div>
@@ -557,18 +557,19 @@
       <div class="modal-hero">
         <span class="modal-icon">🛒</span>
         <div>
-          <div class="modal-tag">Proyecto 01 · React 18 · TypeScript · Supabase · IA Vision · PWA</div>
+          <div class="modal-tag">Proyecto 01 · Destacado · En Producción · Offline-First · PWA</div>
           <h2 class="modal-title">Vesta</h2>
           <p class="modal-subtitle">Aplicación inteligente y minimalista de lista de la compra offline-first con estética Neumorphism, sincronización colaborativa y lectura de tickets con IA</p>
         </div>
       </div>
       <div class="modal-links">
+        <a href="https://vesta-shopping.vercel.app/" target="_blank" rel="noopener noreferrer" class="modal-link-btn primary">🌐 Visitar App en Producción</a>
         <a href="https://github.com/aleramiirez/Vesta" target="_blank" rel="noopener noreferrer" class="modal-link-btn">🐙 Repositorio GitHub</a>
       </div>
       <div class="modal-body">
         <div class="modal-section">
           <h3>¿Qué es?</h3>
-          <p>Vesta es una aplicación web progresiva (PWA) diseñada con estética táctil <em>Neumorphism (Soft UI)</em> en modo claro y oscuro, optimizada para usarse con una sola mano desde la preparación de la lista hasta el recorrido por el supermercado.</p>
+          <p>Vesta es una aplicación web progresiva (PWA) desplegada en producción y diseñada con estética táctil <em>Neumorphism (Soft UI)</em> en modo claro y oscuro, optimizada para usarse con una sola mano desde la preparación de la lista hasta el recorrido por el supermercado.</p>
           <p>Combina una arquitectura <strong>Offline-First</strong> con doble persistencia local (<code>IndexedDB</code> y <code>localStorage</code>) y sincronización opcional en la nube mediante <strong>Supabase</strong> (PostgreSQL con Row-Level Security estricto, OAuth con Google PKCE y canales <strong>Realtime</strong>), junto a un endpoint serverless en <strong>Vercel</strong> que digitaliza tickets físicos o en PDF mediante visión multimodal (<strong>Gemini</strong> con respaldo automático en <strong>Groq Vision</strong>).</p>
         </div>
         <div class="modal-section">
@@ -630,7 +631,7 @@
         </div>
         <div class="modal-section">
           <h3>Infraestructura & Despliegue</h3>
-          <p>Desplegado en <strong>Vercel</strong> con función serverless para el motor de visión (<code>/api/parse-receipt</code>), enrutamiento SPA y cabeceras de caché controladas para PWA (<code>sw.js</code> y <code>manifest.webmanifest</code>). La base de datos, autenticación y canales en tiempo real operan sobre <strong>Supabase</strong>.</p>
+          <p>Desplegado en producción continua en <strong>Vercel</strong> con función serverless para el motor de visión (<code>/api/parse-receipt</code>), enrutamiento SPA y cabeceras de caché controladas para PWA (<code>sw.js</code> y <code>manifest.webmanifest</code>). La base de datos, autenticación y canales en tiempo real operan sobre <strong>Supabase</strong>.</p>
         </div>
         <div class="modal-section">
           <h3>Stack técnico</h3>
@@ -644,7 +645,7 @@
             <span class="modal-tech">Supabase Realtime</span>
             <span class="modal-tech">IndexedDB</span>
             <span class="modal-tech">PWA (Service Worker)</span>
-            <span class="modal-tech">Vercel Serverless</span>
+            <span class="modal-tech">Vercel Serverless (Producción)</span>
             <span class="modal-tech">Gemini Vision API</span>
             <span class="modal-tech">Groq Vision</span>
             <span class="modal-tech">Node Test Runner</span>
